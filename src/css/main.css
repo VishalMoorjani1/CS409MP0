@@ -1,1 +1,26 @@
 /* Your CSS here. */
+
+.card {
+  width: 500px;
+  background: #e3ebf8;
+  margin: auto;
+  padding: 10px;
+}
+
+.card img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  margin: 10px auto 10px;
+}
+
+.card h1,
+.card h4 {
+  text-align: center;
+  margin: 20px;
+}
+
+.card p {
+  margin: 20px;
+  text-align: left;
+}
